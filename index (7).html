@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>70 THERETOWHERE CLONE (FUNCTIONAL) – WEB-BASED</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThereTowhere - Travel Booking</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-8">
+                <div class="flex items-center gap-2">
+                    <span class="text-3xl font-bold text-blue-600">there</span>
+                    <span class="text-3xl font-light text-gray-400">towhere</span>
+                </div>
+                <div class="hidden md:flex gap-6 text-sm font-medium">
+                    <a href="#" onclick="showSection('home')" class="hover:text-blue-600">Discover</a>
+                    <a href="#" onclick="showSection('book')" class="hover:text-blue-600">Book</a>
+                </div>
+            </div>
+
+            <div class="flex-1 max-w-xl mx-8">
+                <input id="search-input" type="text" placeholder="Where do you want to go?" 
+                       class="w-full border border-gray-300 rounded-full px-6 py-3 focus:outline-none focus:border-blue-500"
+                       onkeyup="if(event.key === 'Enter') searchDestinations()">
+            </div>
+
+            <div class="flex items-center gap-6">
+                <button onclick="showLoginModal()" id="login-btn" class="font-medium">Log in</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home-section" class="section">
+        <!-- Hero -->
+        <div class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-24">
+            <div class="max-w-5xl mx-auto px-6 text-center">
+                <h1 class="text-5xl font-bold mb-6">Your Journey Starts Here</h1>
+                <p class="text-2xl">Discover destinations, book trips, and create memories</p>
+            </div>
+        </div>
+
+        <!-- Popular Destinations -->
+        <div class="max-w-7xl mx-auto px-6 py-12">
+            <h2 class="text-2xl font-semibold mb-6">Popular Destinations</h2>
+            <div id="destinations" class="grid grid-cols-2 md:grid-cols-4 gap-6"></div>
+        </div>
+    </section>
+
+    <!-- BOOK SECTION -->
+    <section id="book-section" class="section hidden max-w-7xl mx-auto px-6 py-12">
+        <h2 class="text-3xl font-bold mb-8">Book Your Trip</h2>
+        <div class="bg-white rounded-3xl p-8 max-w-md mx-auto">
+            <input id="from" type="text" placeholder="From" class="w-full p-4 border rounded-2xl mb-4">
+            <input id="to" type="text" placeholder="To" class="w-full p-4 border rounded-2xl mb-6">
+            <button onclick="bookTrip()" class="w-full bg-blue-600 text-white py-4 rounded-2xl font-semibold">Search Trips</button>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-50">
+        <div class="bg-white rounded-3xl p-8 max-w-sm w-full mx-4">
+            <h2 class="text-2xl font-bold mb-6">Welcome to ThereTowhere</h2>
+            <input id="login-email" type="text" placeholder="Email" class="w-full p-4 border rounded-2xl mb-4">
+            <button onclick="login()" class="w-full bg-blue-600 text-white py-4 rounded-2xl font-semibold">Sign In</button>
+            <p onclick="closeLoginModal()" class="text-center mt-6 text-blue-600 cursor-pointer">Close</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
